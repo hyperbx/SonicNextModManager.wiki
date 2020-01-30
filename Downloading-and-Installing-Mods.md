@@ -16,6 +16,8 @@ The downloaded archive should (in most cases) contain a folder, simply drag this
 
 Once you have downloaded and extracted your desired mods, you can select them in the list and order their load priority (files from higher priority mods will overwrite files from lower priority mods) then click `Install mods and launch Sonic 06` to start installing your selected mods, once the installation is done, your chosen emulator will automatically launch and load the game.
 
+***
+
 [[images/mods_list_rightclick.png]]
 
 If you right click on a mod in your Mod List, then you will be presented with a menu containing various options.
