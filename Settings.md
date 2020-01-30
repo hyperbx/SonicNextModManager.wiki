@@ -6,7 +6,7 @@ The _Launch Emulator after installing mods_ option was also covered in the First
 
 _Save File Redirection_ enables or disables custom save files for mods that use them. Mods that don't use a custom save file will be unaffected by this setting been turned on, but mods that do use a supplied save file will not be allowed to load their own file and must instead load the user's standard save file.
 
-_Launch Protocol Manager_ (to do)
+_Launch Protocol Manager_ is used to manage the GameBanana 1-Click Installation support. For information, check the [Protocol Manager page](Protocol-Manager).
 
 _Reset Sonic '06 Mod Manager..._ will remove all the user's settings and patches. The program will then restart into the First Time Setup.
 
