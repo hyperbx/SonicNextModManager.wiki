@@ -15,3 +15,19 @@ The downloaded archive should (in most cases) contain a folder, simply drag this
 [[images/mod_extract.gif]]
 
 Once you have downloaded and extracted your desired mods, you can select them in the list and order their load priority (files from higher priority mods will overwrite files from lower priority mods) then click `Install mods and launch Sonic 06` to start installing your selected mods, once the installation is done, your chosen emulator will automatically launch and load the game.
+
+[[images/mods_list_rightclick.png]]
+
+If you right click on a mod in your Mod List, then you will be presented with a menu containing various options.
+
+The `Mod Information` button will display the information for the mod you have currently selected, including the description and thumbnail (if the mod author chose to include any).
+
+The `Open Folder` button will simply open the folder the mod is installed into.
+
+The `Check for Updates` button will check the mod's update server to see if you have the most recent version. Not all mods support this feature however.
+
+The `Create Mod` button will bring up the Mod Creator. For information on using this to create the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+
+The `Edit Mod` button will bring up the Mod Creator and fill in the details from the selected mod. For information on using this to edit the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+
+The `Delete Mod` button will simply remove the selected mod from your Mods folder and from your Mods List.
