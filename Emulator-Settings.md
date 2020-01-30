@@ -23,4 +23,4 @@ This option will maximise Xenia to fill your monitor upon launch, unchecking thi
 ### Discord Rich Presence
 This option will enable the Discord Rich Presence support in Xenia. if Discord is open, then your now playing status will read playing Xenia and clicking on it will show that you are playing SONIC THE HEDGEHOG. Unchecking this option will remove the information showing what game is being played.
 
-[[images/discord_rich_presence.png]]
+[[images/discord_rich_presence.PNG]]
