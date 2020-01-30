@@ -8,7 +8,7 @@ Welcome to the Sonic '06 Mod Manager wiki!
     - [Configuring Game Tweaks](Configuring-Game-Tweaks) - descriptions of the various tweaks available within the Sonic '06 Mod Manager.
     - [Updates](Updates) - descriptions of the various options within the Updates tab. (_allan please add details_)
     - [Settings](Settings) - descriptions of the various options within the Settings tab.
-        - [Protocol Manager](Protocol-Manager) - description of the functionality of the Protocol Manager.
+        - [Protocol Manager](Protocol-Manager) - description of the functionality of the Protocol Manager. (_allan please add details_)
  - For Developers
     - [Creating a Mod](Creating-a-Mod) - Information on how to create a mod from within the Sonic '06 Mod Manager. (_allan please add details_)
  - Patches
