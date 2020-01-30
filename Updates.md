@@ -1,6 +1,6 @@
 [[images/updates.png]]
 
-The updates tab allows the user to easily update both the Sonic '06 Mod Manager, Community Patches and any supported mods. By default, the Mod Manager will automatically check for updates and inform the user in the Status Bar if a new version is available. The _Check automatically on launch_ checkbox will disable this behaviour. To manually check for an update, click on the _Check for software updates_ button. If an update is found, then the button will become _Fetch the latest version_ instead, which will automatically download and install the newest available version.
+The updates tab allows the user to easily update Sonic '06 Mod Manager, Community Patches and any supported mods. By default, the Mod Manager will automatically check for updates and inform the user in the Status Bar if a new version is available. The _Check automatically on launch_ checkbox will disable this behaviour. To manually check for an update, click on the _Check for software updates_ button. If an update is found, then the button will become _Fetch the latest version_ instead, which will automatically download and install the newest available version.
 
 Changelogs will be written to the box beneath the update button, showing the version number and describing the changes made in the new release.
 
