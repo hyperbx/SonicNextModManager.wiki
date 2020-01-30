@@ -8,6 +8,7 @@
     - [Configuring Game Tweaks](Configuring-Game-Tweaks)
     - [Updates](Updates)
     - [Settings](Settings)
+        - [Protocol Manager](Protocol-Manager)
  - For Developers
     - [Creating a Mod](Creating-a-Mod)
  - Patches
