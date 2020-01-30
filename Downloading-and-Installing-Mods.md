@@ -2,7 +2,7 @@
 
 Once you have configured the Mod Manager, it's time to download and prepare some mods for installation. The [Sonic ‘06 GameBanana page](https://gamebanana.com/games/6836) is the main hub for Sonic ‘06 mods, so most mods will be found there.
 
-Mods on GameBanana support a 1-Click Install system, allowing the user to download and automatically extract the mod to their mods directory. For information on enabling this, see the Settings page (link tbd), for now though, we will cover manually downloading and extracting mods.
+Mods on GameBanana support a 1-Click Install system, allowing the user to download and automatically extract the mod to their mods directory. For information on enabling this, see the [Protocol Manager](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Protocol-Manager) page, for now though, we will cover manually downloading and extracting mods.
 
 [[images/gamebanana_files.PNG]]
 
