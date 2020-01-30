@@ -2,6 +2,8 @@
 
 Upon first launching the Mod Manager, you will be presented with a First Time Setup. This menu is designed to streamline initial setup, by selecting the various required paths from one section.
 
+***
+
 ### Mods Directory
 
 This is the folder where you intend to place your mods; this folder can be placed anywhere you like, but it should be kept separate from your game directory.
@@ -23,6 +25,8 @@ This option allows you to choose a save file to use whenever the game is launche
 
 ### Launch emulator after installing mods
 Simply tells the Mod Manager whether or not it should launch the specified emulator once mod installation is completed. If using real hardware, then this option should be unchecked.
+
+***
 
 [[images/first_time_setup_done.png]]
 
