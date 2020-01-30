@@ -15,6 +15,6 @@ Welcome to the Sonic '06 Mod Manager wiki!
 ***
 
  - For Mod Developers
-    - [Creating a Mod](Creating-a-Mod) - Information on how to create a mod from within the Sonic '06 Mod Manager. (_allan please add details_)
+    - [Creating a Mod](Creating-a-Mod) - Information on how to create a mod from within the Sonic '06 Mod Manager.
  - For Patch Developers
     - [Scripting Language](Scripting-Language) - a list of functions you can use to make your own patches with.
