@@ -1,6 +1,6 @@
 [Home](Home)
 
  - Setup
-    - [First Time Setup](Beginner's-Guide)
+    - [First Time Setup](First-Time-Setup)
  - Patches
     - [Scripting Language](Scripting-Language)
