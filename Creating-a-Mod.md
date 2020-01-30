@@ -2,6 +2,8 @@ To setup a mod folder from the Mod Manager, right click your Mods List and selec
 
 [[images/mod_create_tab1.png]]
 
+The first tab contains the details for your mod. Most of these are used to fill out the Mods List.
+
 The image at the top of this tab is your mod thumbnail, this will be displayed when the user views your mod's information. Click the `Browse` button to select an image on your system, this will be copied to your mod's directory and renamed to thumbnail.
 
 The `Title` box is where you should input the title of your mod. This will be displayed in the Mods list.
@@ -16,7 +18,7 @@ The `System` dropdown box determines which version of the game your mod is desig
 
 [[images/mod_create_tab2.png]]
 
-(tab 2 placeholder)
+The second tab is where you should write a description of your mod. This will be seen by the user when they view your mod information, so ensure it is useful. This can also be a good spot to credit others who worked on your mod if they are not included in the author field.
 
 [[images/mod_create_tab3.png]]
 
