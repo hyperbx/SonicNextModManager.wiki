@@ -15,8 +15,6 @@ If you have a disc image of the game (usually with a .ISO extension) then you wi
 
 [[images/toolkit_iso_extract.png]]
 
-(To-Do: Extracting a PS3 ISO?)
-
 ### Emulator Executable
 This is the executable for the Emulator you plan to run the game on (likely either [Xenia](https://github.com/xenia-canary/xenia-canary/releases) or [RPCS3](https://rpcs3.net/download)). If you only intend to run the game on real hardware via an install on a USB Storage Device, then you can leave this box empty.
 
