@@ -23,7 +23,7 @@ This option allows the user to change the level of [Multisample Anti-Aliasing](h
 
 This option will only work with the Default Renderer and not any of the alternative Render Options.
 
-The Force MSAA button will force the game to use its 2x MSAA in sections where it would normally disable the Anti-Aliasing. Like with the standard Anti-Aliasing option, this requires the Default Renderer.
+The **Force MSAA** button will force the game to use its 2x MSAA in sections where it would normally disable the Anti-Aliasing. Like with the standard Anti-Aliasing option, this requires the Default Renderer.
 
 ### Camera Tweaks
 These options allow the user to configure the position of the in game camera, changing its distance from the player, it’s height and it’s field of view. Alternatively, the user can also select three different camera presets.
@@ -33,6 +33,6 @@ These options allow the user to configure the position of the in game camera, ch
 ### Character Tweaks
 These options allow the user to tweak various parameters of the in game characters, helping to make certain characters more fun to control.
 
-Amy’s Hammer Range allows the user to configure the range at which Amy’s Piko Piko Hammer attack will make contact with an enemy or physics object, allowing her to attack things from a further distance than the short range in the standard game.
+**Amy’s Hammer Range** allows the user to configure the range at which Amy’s Piko Piko Hammer attack will make contact with an enemy or physics object, allowing her to attack things from a further distance than the short range in the standard game.
 
-Unlock Tails’ Flight Limit will remove the arbitrary height cap Tails’ flight has, allowing him to continue ascending until he tires out, rather than hitting an invisible ceiling after ascending a certain amount.
+**Unlock Tails’ Flight Limit** will remove the arbitrary height cap Tails’ flight has, allowing him to continue ascending until he tires out, rather than hitting an invisible ceiling after ascending a certain amount.
