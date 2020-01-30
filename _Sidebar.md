@@ -6,6 +6,8 @@
     - [Emulator Settings](Emulator-Settings)
     - [Patch Installation](Patch-Installation)
     - [Configuring Game Tweaks](Configuring-Game-Tweaks)
+    - [Updates](Updates)
+    - [Settings](Settings)
  - For Developers
     - [Creating a Mod](Creating-a-Mod)
  - Patches
