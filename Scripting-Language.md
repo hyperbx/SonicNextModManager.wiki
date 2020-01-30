@@ -43,6 +43,6 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``ParameterEdit("core\player\amy.lub"|"c_jump_run"|"9 * (meter / sec)")``
 - ``ParameterRename("core\player\silver.lub"|"c_jump_run"|"c_jump_banana")``
 - ``ParameterErase("core\player\silver.lub"|"c_jump_banana")``
-- ``PackageAdd("core\player\sonic_new.pkg"|"motion"|"some_event"|"player/sonic_new/blah.xnm")``
+- ``PackageAdd("core\player\sonic_new.pkg"|"motion"|"thing"|"player/sonic_new/blah.xnm")``
 - ``PackageEdit("core\player\snow_board.pkg"|"motion"|"against"|"player/sonic_new/so_brd_collision_Root.xnm")``
 - ``StringReplace("core\player\sonic_new.lub"|"other_module_sonic_homing"|"other_module_blaze_homing")``
