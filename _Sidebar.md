@@ -6,5 +6,7 @@
     - [Emulator Settings](Emulator-Settings)
     - [Patch Installation](Patch-Installation)
     - [Configuring Game Tweaks](Configuring-Game-Tweaks)
+ - For Developers
+    - [Creating a Mod](Creating-a-Mod)
  - Patches
     - [Scripting Language](Scripting-Language)
