@@ -9,7 +9,7 @@
     - [Updates](Updates)
     - [Settings](Settings)
         - [Protocol Manager](Protocol-Manager)
- - For Developers
+ - For Mod Developers
     - [Creating a Mod](Creating-a-Mod)
- - Patches
+ - For Patch Developers
     - [Scripting Language](Scripting-Language)
