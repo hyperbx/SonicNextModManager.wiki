@@ -22,7 +22,17 @@ The second tab is where you should write a description of your mod. This will be
 
 [[images/mod_create_tab3.png]]
 
-(tab 3 placeholder)
+The third tab controls aspects of the filesystem with your mod, relating to the ARC Merging and Custom ARC Support functionalities.
+
+The `Read-only` box is only available if your mod is marked as being `Mergeable with other mods`. Any arcs included in this box will be ignored by the merge engine and simply be copied instead, this is useful for stage mods, where you don't want your custom terrain to be merged with the base game's.
+
+The `Custom` box tells the Mod Manager that the archives included in it are ones not present in the base game. This is needed to make the Mod Manager copy them and add an entry to the archive.pkg file within system.arc to tell the game to load your files.
+
+The `Save` box tells the Mod Manager what file to use as a Save File when this mod is active. This option will be ignored if the user has disabled `Save file redirection` from the Settings tab.
+
+The `Mergeable with other mods` checkbox marks your mod as a Merge Mod, this will make the Mod Manager merge the files from your arc files into the base game files. This is useful for mods that change a few small files within a larger arc, as it reduces the filesize of your mod by removing unchanged assets.
+
+The `Generate default filesystm` checkbox will create the `win32` and `xenon` (`ps3 if your game directory points to an EBOOT) folders (as well as all the subfolders within them) automatically upon creation of your mod.
 
 [[images/mod_create_tab4.png]]
 
