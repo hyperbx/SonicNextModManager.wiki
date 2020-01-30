@@ -2,6 +2,8 @@
 
 The Emulator Tab allows you to configure various Xenia options (RPCS3 lacks the useful command line parameters to enable this configuration) and change your emulator executable and external save file. As the first two options were already covered in the First Time Setup segment of this guide, we will skip them and detail the various Xenia options available.
 
+***
+
 ### Graphics API
 This option will allow you to change Xenia’s Graphics API between DirectX 12 and Vulkan, this should only be changed if your computer cannot run Xenia with DirectX 12, as the Vulkan Renderer is very inaccurate and causes multiple graphical anomalies in game.
 
