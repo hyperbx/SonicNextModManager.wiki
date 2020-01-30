@@ -5,5 +5,6 @@ Welcome to the Sonic '06 Mod Manager wiki!
     - [Downloading and Installing Mods](Downloading-and-Installing-Mods) - information on how to download, extract and install mods.
     - [Emulator Settings](Emulator-Settings) - descriptions of the various options for configuring Xenia.
     - [Patch Installation](Patch-Installation) - information on installing patches.
+    - [Configuring Game Tweaks](Configuring-Game-Tweaks) - descriptions of the various tweaks available within the Sonic '06 Mod Manager.
  - Patches
     - [Scripting Language](Scripting-Language) - a list of functions you can use to make your own patches with.
