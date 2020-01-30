@@ -8,9 +8,9 @@ Welcome to the Sonic '06 Mod Manager wiki!
     - [Emulator Settings](Emulator-Settings) - descriptions of the various options for configuring Xenia.
     - [Patch Installation](Patch-Installation) - information on installing patches.
     - [Configuring Game Tweaks](Configuring-Game-Tweaks) - descriptions of the various tweaks available within the Sonic '06 Mod Manager.
-    - [Updates](Updates) - descriptions of the various options within the Updates tab. (_allan please add details_)
+    - [Updates](Updates) - descriptions of the various options within the Updates tab.
     - [Settings](Settings) - descriptions of the various options within the Settings tab.
-        - [Protocol Manager](Protocol-Manager) - description of the functionality of the Protocol Manager. (_allan please add details_)
+        - [Protocol Manager](Protocol-Manager) - description of the functionality of the Protocol Manager.
 
 ***
 
