@@ -11,7 +11,7 @@ This is the folder where you intend to place your mods; this folder can be place
 ### Game Executable
 
 This is the game executable for your copy of Sonic ‘06. Depending on the platform you intend to use, this file should be named either default.xex (for the Xbox 360 version of the game) or EBOOT.BIN (for the PlayStation 3 version of the game).
-If you have a disc image of the game (usually with a .ISO extension) then you will need to extract it. To do this, download, extract and run the [Sonic ‘06 Toolkit](https://gamebanana.com/tools/6576). Go to _File_, then _Extract Xbox 360 ISO…_ Navigate to your Xbox 360 ISO and select it, then wait for the Status Bar at the bottom to display _Extracted ‘ISONAME.iso’ successfully…_, do not close the Toolkit until this is displayed (to check previous status messages, simply click on the Status Bar).
+If you have a disc image of the game (usually with a .ISO extension) then you will need to extract it. To do this, download, extract and run the [Sonic ‘06 Toolkit](https://gamebanana.com/tools/6576). Go to `File`, then `Extract Xbox 360 ISO…` Navigate to your Xbox 360 ISO and select it, then wait for the Status Bar at the bottom to display `Extracted ‘ISONAME.iso’ successfully…`, do not close the Toolkit until this is displayed (to check previous status messages, simply click on the Status Bar).
 
 [[images/toolkit_iso_extract.png]]
 
