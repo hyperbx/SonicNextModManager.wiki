@@ -10,8 +10,8 @@
 - ``WriteByte(file|offset|byte)`` - Writes a byte to the specified offset in the file.
 - ``WriteBase64(file|data)`` - Writes Base64 data to a binary file.
 - ``WriteNopPPC(file|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.
-- ``DecryptXEX(location)`` - Decrypts an XEX (Xbox 360 executable).
-- ``DecompressXEX(location)`` - Decompresses an XEX (Xbox 360 executable).
+- ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
+- ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
 - ``ParameterAdd(file|parameter|value)`` - Adds a Lua parameter.¹
 - ``ParameterEdit(file|parameter|value)`` - Edits a Lua parameter.¹
 - ``ParameterRename(file|old|new)`` - Renames a Lua parameter.¹
@@ -21,6 +21,11 @@
 - ``StringReplace(file|old|new)`` - Replaces a string.¹
 
 1 - works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
+
+# Flags
+- ``All Systems:`` - Specifies that the below code is for All Systems.
+- ``Xbox 360:`` - Specifies that the below code is only for the Xbox 360.
+- ``PlayStation 3:`` - Specifies that the below code is only for the PlayStation 3.
 
 # Examples
 _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/``ps3``).**_
@@ -34,11 +39,11 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``EndBlock("core\archives\player.arc")``
 
 ### Advanced
-- ``WriteByte("default.xex"|0xB10DB3|0x29)``
+- ``WriteByte(Executable|0xB10DB3|0x29)``
 - ``WriteBase64("core\shader\std\BurnoutBlurFilter.fxo"|"soMEBasE64stRINgtHAtIsTOoLoNGtOfiTINThIsexAMPLe==")``
-- ``WriteNopPPC("default.xex"|0x217710)``
-- ``DecryptXEX("default.xex")``
-- ``DecompressXEX("default.xex")``
+- ``WriteNopPPC(Executable|0x217710)``
+- ``DecryptExecutable()``
+- ``DecompressExecutable()``
 - ``ParameterAdd("core\player\snow_board.lub"|"c_hair"|"{ "SomeHairBone" }")``
 - ``ParameterEdit("core\player\amy.lub"|"c_jump_run"|"9 * (meter / sec)")``
 - ``ParameterRename("core\player\silver.lub"|"c_jump_run"|"c_jump_banana")``
@@ -46,3 +51,15 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``PackageAdd("core\player\sonic_new.pkg"|"motion"|"thing"|"player/sonic_new/blah.xnm")``
 - ``PackageEdit("core\player\snow_board.pkg"|"motion"|"against"|"player/sonic_new/so_brd_collision_Root.xnm")``
 - ``StringReplace("core\player\sonic_new.lub"|"other_module_sonic_homing"|"other_module_blaze_homing")``
+
+### Flags
+```
+All Systems:
+DecryptExecutable()
+
+Xbox 360:
+WriteByte(Executable|0xB10DB3|0x29)
+
+PlayStation 3:
+WriteByte(Executable|0xC1837A|0x32)
+```
