@@ -63,4 +63,5 @@ WriteByte(Executable|0xB10DB3|0x29)
 
 PlayStation 3:
 WriteByte(Executable|0xC1837A|0x32)
+EncryptExecutable()
 ```
