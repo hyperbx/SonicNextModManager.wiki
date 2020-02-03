@@ -10,6 +10,7 @@
 - ``WriteByte(file|offset|byte)`` - Writes a byte to the specified offset in the file.
 - ``WriteBase64(file|data)`` - Writes Base64 data to a binary file.
 - ``WriteNopPPC(file|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.
+- ``DecryptExecutable()`` - Encrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
 - ``ParameterAdd(file|parameter|value)`` - Adds a Lua parameter.¹
