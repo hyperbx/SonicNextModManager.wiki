@@ -1,5 +1,8 @@
-[[images/header_logo.png]]
-Welcome to the Sonic '06 Mod Manager wiki!
+<h1 align="center">Welcome to the Sonic '06 Mod Manager wiki!</h1>
+<p align="center">
+    <img src="https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/images/header_logo.png"
+         width="512"/>
+</p>
 
 ***
 
