@@ -4,9 +4,13 @@ Various options can be configured for the Sonic '06 Mod Manager, this page will 
 
 The `Launch Emulator after installing mods` option was also covered in the First Time Setup and thus will be skipped.
 
+The `Uninstall mods automatically`option tells the Mod Manager whether or not it should uninstall the mods upon closing the game. This can be useful if you intend to use a set of mods over multiple play sessions, as it will save you the need to reinstall them every time.
+
 `Save File Redirection` enables or disables custom save files for mods that use them. Mods that don't use a custom save file will be unaffected by this setting been turned on, but mods that do use a supplied save file will not be allowed to load their own file and must instead load the user's standard save file.
 
 `Launch Protocol Manager` is used to manage the GameBanana 1-Click Installation support. For information, check the [Protocol Manager page](Protocol-Manager).
+
+The `Create a snapshot...` option allows the user to save a file containing various pieces of configuration information for the Mod Manager. If reporting an issue, be sure to include a snapshot with it!
 
 `Reset Sonic '06 Mod Manager...` will remove all the user's settings and patches. The program will then restart into the First Time Setup.
 

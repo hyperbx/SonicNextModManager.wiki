@@ -1,3 +1,4 @@
+[[images/header_logo.png]]
 Welcome to the Sonic '06 Mod Manager wiki!
 
 ***
