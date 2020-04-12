@@ -7,13 +7,13 @@
 - ``EndBlock(archive)`` - Repacks an archive from the temporary location created by BeginBlock().
 
 # Advanced
+- ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
+- ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
 - ``WriteByte(file|offset|byte)`` - Writes a byte to the specified offset in the file.
 - ``WriteNullBytes(file|offset|count)`` - Writes null bytes to the specified offset in the file.
 - ``WriteBase64(file|data)`` - Writes Base64 data to a binary file.
 - ``WriteNopPPC(file|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.
-- ``EncryptExecutable()`` - Encrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
-- ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
-- ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
+- ``WriteTextBytes(file|offset|text)`` - Writes ASCII text in bytes to the specified offset in the file.
 - ``ParameterAdd(file|parameter|value)`` - Adds a Lua parameter.¹
 - ``ParameterEdit(file|parameter|value)`` - Edits a Lua parameter.¹
 - ``ParameterRename(file|old|new)`` - Renames a Lua parameter.¹
@@ -41,11 +41,13 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``EndBlock("core\archives\player.arc")``
 
 ### Advanced
-- ``WriteByte(Executable|0xB10DB3|0x29)``
-- ``WriteBase64("core\shader\std\BurnoutBlurFilter.fxo"|"soMEBasE64stRINgtHAtIsTOoLoNGtOfiTINThIsexAMPLe==")``
-- ``WriteNopPPC(Executable|0x217710)``
 - ``DecryptExecutable()``
 - ``DecompressExecutable()``
+- ``WriteByte(Executable|0xB10DB3|0x29)``
+- ``WriteNullBytes(Executable|0x6852A|57)``
+- ``WriteTextBytes(Executable|0x365AA|"csc/scene_csc_a.lua")``
+- ``WriteBase64("core\shader\std\BurnoutBlurFilter.fxo"|"soMEBasE64stRINgtHAtIsTOoLoNGtOfiTINThIsexAMPLe==")``
+- ``WriteNopPPC(Executable|0x217710)``
 - ``ParameterAdd("core\player\snow_board.lub"|"c_hair"|"{ "SomeHairBone" }")``
 - ``ParameterEdit("core\player\amy.lub"|"c_jump_run"|"9 * (meter / sec)")``
 - ``ParameterRename("core\player\silver.lub"|"c_jump_run"|"c_jump_banana")``
@@ -64,5 +66,4 @@ WriteByte(Executable|0xB10DB3|0x29)
 
 PlayStation 3:
 WriteByte(Executable|0xC1837A|0x32)
-EncryptExecutable()
 ```
