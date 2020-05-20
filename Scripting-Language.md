@@ -20,6 +20,8 @@
 - ``ParameterErase(file|parameter)`` - Removes all instances of a parameter from a Lua file.¹
 - ``PackageAdd(file|key|event|reference)`` - Adds a PKG event.¹
 - ``PackageEdit(file|key|event|reference)`` - Edits a PKG event.¹
+- ``TextAdd(file|name|placeholder|text)`` - Adds an MST entry.¹
+- ``TextEdit(file|name|placeholder|text)`` - Edits an MST entry.¹
 - ``StringReplace(file|old|new)`` - Replaces a string.¹
 
 1 - works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
@@ -52,6 +54,8 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``ParameterEdit("core\player\amy.lub"|"c_jump_run"|"9 * (meter / sec)")``
 - ``ParameterRename("core\player\silver.lub"|"c_jump_run"|"c_jump_banana")``
 - ``ParameterErase("core\player\silver.lub"|"c_jump_banana")``
+- ``TextAdd("core\text\english\msg_mainmenu.e.mst"|"banana"|"picture(button_a)"|"$ this is pointless")``
+- ``TextEdit("core\text\english\msg_mainmenu.e.mst"|"kingdomvalley"|""|"TOTALLY A LEGIT STAGE")``
 - ``PackageAdd("core\player\sonic_new.pkg"|"motion"|"thing"|"player/sonic_new/blah.xnm")``
 - ``PackageEdit("core\player\snow_board.pkg"|"motion"|"against"|"player/sonic_new/so_brd_collision_Root.xnm")``
 - ``StringReplace("core\player\sonic_new.lub"|"other_module_sonic_homing"|"other_module_blaze_homing")``
