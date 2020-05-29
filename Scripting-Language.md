@@ -9,6 +9,7 @@
 # Advanced
 - ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
+- ``EncryptExecutable()`` - Encrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``WriteByte(file|offset|byte)`` - Writes a byte to the specified offset in the file.
 - ``WriteNullBytes(file|offset|count)`` - Writes null bytes to the specified offset in the file.
 - ``WriteBase64(file|data)`` - Writes Base64 data to a binary file.
@@ -18,8 +19,9 @@
 - ``ParameterEdit(file|parameter|value)`` - Edits a Lua parameter.¹
 - ``ParameterRename(file|old|new)`` - Renames a Lua parameter.¹
 - ``ParameterErase(file|parameter)`` - Removes all instances of a parameter from a Lua file.¹
-- ``PackageAdd(file|key|event|reference)`` - Adds a PKG event.¹
-- ``PackageEdit(file|key|event|reference)`` - Edits a PKG event.¹
+- ``PackageAdd(file|type|friendlyName|filePath)`` - Adds a PKG event.¹
+- ``PackageEdit(file|type|friendlyName|filePath)`` - Edits a PKG event.¹
+- ``PackageErase(file|type|friendlyName)`` - Removes all instances of a parameter from a PKG file.¹
 - ``TextAdd(file|name|placeholder|text)`` - Adds an MST entry.¹
 - ``TextEdit(file|name|placeholder|text)`` - Edits an MST entry.¹
 - ``StringReplace(file|old|new)`` - Replaces a string.¹
@@ -30,6 +32,8 @@
 - ``All Systems:`` - Specifies that the below code is for All Systems.
 - ``Xbox 360:`` - Specifies that the below code is only for the Xbox 360.
 - ``PlayStation 3:`` - Specifies that the below code is only for the PlayStation 3.
+- ``Ignore(string0|string1|..)`` - Tells the directory iterator to ignore file names containing these strings.
+- ``Search(string0|string1|..)`` - Tells the directory iterator to search for file names containing these strings.
 
 # Examples
 _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/``ps3``).**_
