@@ -27,9 +27,8 @@
 - ``TextEdit("file"|"name"|"placeholder"|"text")`` - Edits an MST entry.¹
 - ``StringReplace("file"|"old"|"new")`` - Replaces a string.¹
 
-1 - works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
-
-2 - array is accepted with or without spaces.
+1. works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
+2. array is accepted with or without spaces.
 
 # Flags
 - ``All Systems:`` - Specifies that the below code is for All Systems.
