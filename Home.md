@@ -14,7 +14,6 @@
     - [Configuring Game Tweaks](Configuring-Game-Tweaks) - descriptions of the various tweaks available within the Sonic '06 Mod Manager.
     - [Updates](Updates) - descriptions of the various options within the Updates tab.
     - [Settings](Settings) - descriptions of the various options within the Settings tab.
-        - [Protocol Manager](Protocol-Manager) - description of the functionality of the Protocol Manager.
 
 ***
 
