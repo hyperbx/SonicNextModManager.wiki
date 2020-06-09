@@ -8,7 +8,7 @@ The `Uninstall mods automatically`option tells the Mod Manager whether or not it
 
 `Save File Redirection` enables or disables custom save files for mods that use them. Mods that don't use a custom save file will be unaffected by this setting been turned on, but mods that do use a supplied save file will not be allowed to load their own file and must instead load the user's standard save file.
 
-`Launch Protocol Manager` is used to manage the GameBanana 1-Click Installation support. For information, check the [Protocol Manager page](Protocol-Manager).
+`Install/Uninstall 1-Click URL Handler` will enable or disable the GameBanana one click install support.
 
 The `Create a snapshot...` option allows the user to save a file containing various pieces of configuration information for the Mod Manager. If reporting an issue, be sure to include a snapshot with it!
 
