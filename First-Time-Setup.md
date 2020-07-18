@@ -16,7 +16,7 @@ If you have a disc image of the game (usually with a .ISO extension) then you wi
 [[images/toolkit_iso_extract.png]]
 
 ### Emulator Executable
-This is the executable for the Emulator you plan to run the game on (likely either [Xenia](https://cdn.discordapp.com/attachments/520738434105475072/664475474667241472/Xenia_f23ba862.zip) (this build from October 2019 is currently recommended for running Sonic '06) or [RPCS3](https://rpcs3.net/download) (currently unable to run the game properly)). If you only intend to run the game on real hardware via an install on a USB Storage Device, then you can leave this box empty.
+This is the executable for the Emulator you plan to run the game on (likely either [Xenia](https://xenia.jp/download/) or [RPCS3](https://rpcs3.net/download) (currently unable to run the game properly)). If you only intend to run the game on real hardware via an install on a USB Storage Device, then you can leave this box empty.
 
 ### Save Data
 This option allows you to choose a save file to use whenever the game is launched through the Mod Manager, for most users, leaving this box empty will be fine, as the game will just use its normal save file within your chosen emulator.
