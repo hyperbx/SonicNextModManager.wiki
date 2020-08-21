@@ -22,7 +22,7 @@ If you have a disc image (`*.iso`) of the game, then you will need to extract it
 [[images/toolkit_iso_extract.png]]
 
 ### Emulator Executable
-This is the executable for the Emulator you plan to run the game on (likely either [Xenia](https://xenia.jp/download/) or [RPCS3](https://rpcs3.net/download) (currently unable to run the game properly)). If you only intend to run the game on real hardware via an install on a USB Storage Device, then you can leave this box empty.
+This is the executable for the Emulator you plan to run the game on (likely either [Xenia](https://xenia.jp/download/) or [RPCS3](https://rpcs3.net/download) (currently unable to run the game properly). If you only intend to run the game on real hardware via an install on a USB Storage Device, then you can leave this box empty.
 
 ### Save Data
 This option allows you to choose a save file to use whenever the game is launched through the Mod Manager, for most users, leaving this box empty will be fine, as the game will just use its normal save file within your chosen emulator.
