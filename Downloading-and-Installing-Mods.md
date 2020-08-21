@@ -22,14 +22,14 @@ Once you have downloaded and extracted your desired mods, you can select them in
 
 If you right click on a mod in your Mod List, then you will be presented with a menu containing various options.
 
-The `Mod Information` button will display the information for the mod you have currently selected, including the description and thumbnail (if the mod author chose to include any).
+* The `Mod Information` button will display the information for the mod you have currently selected, including the description and thumbnail (if the mod author chose to include any).
 
-The `Open Folder` button will simply open the folder the mod is installed into.
+* The `Open Folder` button will simply open the folder the mod is installed into.
 
-The `Check for Updates` button will check the mod's update server to see if you have the most recent version. Not all mods support this feature however.
+* The `Check for Updates` button will check the mod's update server to see if you have the most recent version. Not all mods support this feature however.
 
-The `Create Mod` button will bring up the Mod Creator. For information on using this to create the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+* The `Create Mod` button will bring up the Mod Creator. For information on using this to create the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
 
-The `Edit Mod` button will bring up the Mod Creator and fill in the details from the selected mod. For information on using this to edit the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+* The `Edit Mod` button will bring up the Mod Creator and fill in the details from the selected mod. For information on using this to edit the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
 
-The `Delete Mod` button will simply remove the selected mod from your Mods folder and from your Mods List.
+* The `Delete Mod` button will simply remove the selected mod from your Mods folder and from your Mods List.
