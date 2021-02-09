@@ -8,7 +8,6 @@
 
 # Advanced
 - ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
-- ``DecompressExecutable()`` - Decompresses the game's XEX (Xbox 360 executable).
 - ``EncryptExecutable()`` - Encrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``WriteByte("file"|offset|byte)`` - Writes a byte to the specified offset in the file.
 - ``WriteBytes("file"|offset|"bytes")`` - Writes a byte array to the specified offset in the file.²
