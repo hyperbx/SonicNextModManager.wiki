@@ -34,5 +34,3 @@ These options allow the user to configure the position of the in game camera, ch
 These options allow the user to tweak various parameters of the in game characters, helping to make certain characters more fun to control.
 
 **Amy’s Hammer Range** allows the user to configure the range at which Amy’s Piko Piko Hammer attack will make contact with an enemy or physics object, allowing her to attack things from a further distance than the short range in the standard game.
-
-**Unlock Tails’ Flight Limit** will remove the arbitrary height cap Tails’ flight has, allowing him to continue ascending until he tires out, rather than hitting an invisible ceiling after ascending a certain amount.
