@@ -10,10 +10,12 @@
 - ``DecryptExecutable()`` - Decrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``EncryptExecutable()`` - Encrypts the game's XEX/EBOOT (Xbox 360/PlayStation 3 executable respectively).
 - ``WriteByte("file"|offset|byte)`` - Writes a byte to the specified offset in the file.
-- ``WriteBytes("file"|offset|"bytes")`` - Writes a byte array to the specified offset in the file.²
+- ``WriteBytes("file"|offset|"bytes")`` - Writes a byte array to the specified offset in the file.²³
+- ``WriteVirtualBytes(offset|"bytes")`` - Writes a byte array to the relative virtual address in the executable.²
 - ``WriteNullBytes("file"|offset|count)`` - Writes null bytes to the specified offset in the file.
 - ``WriteBase64("file"|"data")`` - Writes Base64 data to a binary file.
-- ``WriteNopPPC("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.
+- ``WriteNopPPC("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.³
+- ``WriteVirtualNop("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the relative virtual address in the executable.
 - ``WriteTextBytes("file"|offset|"text")`` - Writes ASCII text in bytes to the specified offset in the file.
 - ``ParameterAdd("file"|"parameter"|"value")`` - Adds a Lua parameter.¹
 - ``ParameterEdit("file"|"parameter"|"value")`` - Edits a Lua parameter.¹
@@ -28,6 +30,7 @@
 
 1. works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
 2. array is accepted with or without spaces.
+3. deprecated for writing to the executable - use the virtual versions of the functions instead.
 
 # Flags
 - ``All Systems:`` - Specifies that the below code is for All Systems.
