@@ -15,7 +15,7 @@
 - ``WriteNullBytes("file"|offset|count)`` - Writes null bytes to the specified offset in the file.
 - ``WriteBase64("file"|"data")`` - Writes Base64 data to a binary file.
 - ``WriteNopPPC("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.³
-- ``WriteVirtualNop("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the relative virtual address in the executable.
+- ``WriteVirtualNop(offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the relative virtual address in the executable.
 - ``WriteTextBytes("file"|offset|"text")`` - Writes ASCII text in bytes to the specified offset in the file.
 - ``ParameterAdd("file"|"parameter"|"value")`` - Adds a Lua parameter.¹
 - ``ParameterEdit("file"|"parameter"|"value")`` - Edits a Lua parameter.¹
