@@ -14,8 +14,8 @@
 - ``WriteVirtualBytes(offset|"bytes")`` - Writes a byte array to the relative virtual address in the executable.²
 - ``WriteNullBytes("file"|offset|count)`` - Writes null bytes to the specified offset in the file.
 - ``WriteBase64("file"|"data")`` - Writes Base64 data to a binary file.
-- ``WriteNopPPC("file"|offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.³
-- ``WriteVirtualNop(offset)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the relative virtual address in the executable.
+- ``WriteNopPPC("file"|offset|count)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the specified offset at the file path.³⁴
+- ``WriteVirtualNop(offset|count)`` - Writes a [NOP value](https://en.wikipedia.org/wiki/NOP_(code)) to the relative virtual address in the executable.⁴
 - ``WriteTextBytes("file"|offset|"text")`` - Writes ASCII text in bytes to the specified offset in the file.
 - ``ParameterAdd("file"|"parameter"|"value")`` - Adds a Lua parameter.¹
 - ``ParameterEdit("file"|"parameter"|"value")`` - Edits a Lua parameter.¹
@@ -31,6 +31,7 @@
 1. works recursively (if no file name is specified and the path exists, it will process the function for every file in the directory).
 2. array is accepted with or without spaces.
 3. deprecated for writing to the executable - use the virtual versions of the functions instead.
+4. count is optional.
 
 # Flags
 - ``All Systems:`` - Specifies that the below code is for All Systems.
@@ -55,10 +56,12 @@ _**NOTE: ``core`` is automatically replaced with the detected system (``xenon``/
 - ``DecompressExecutable()``
 - ``WriteByte(Executable|0xB10DB3|0x29)``
 - ``WriteBytes(Executable|0x510A4|"00 FF 19 4A")``
+- ``WriteVirtualBytes(Executable|0x824E0A4|"00 FF 19 4A")``
 - ``WriteNullBytes(Executable|0x6852A|57)``
 - ``WriteTextBytes(Executable|0x365AA|"csc/scene_csc_a.lua")``
 - ``WriteBase64("core\shader\std\BurnoutBlurFilter.fxo"|"soMEBasE64stRINgtHAtIsTOoLoNGtOfiTINThIsexAMPLe==")``
-- ``WriteNopPPC(Executable|0x217710)``
+- ``WriteNopPPC(Executable|0x217710|5)``
+- ``WriteVirtualNop(Executable|0x82214710|5)``
 - ``ParameterAdd("core\player\snow_board.lub"|"c_hair"|"{ "SomeHairBone" }")``
 - ``ParameterEdit("core\player\amy.lub"|"c_jump_run"|"9 * (meter / sec)")``
 - ``ParameterRename("core\player\silver.lub"|"c_jump_run"|"c_jump_banana")``
