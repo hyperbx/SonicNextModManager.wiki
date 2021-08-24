@@ -20,7 +20,7 @@ The `System` drop-down box determines which version of the game your mod is desi
 
 The second tab is where you should write a description of your mod. This will be seen by the user when they view your mod information, so ensure it is useful. This can also be a good spot to credit others who worked on your mod if they are not included in the author field.
 
-[[images/mod_create_tab3.png]]
+[[images/mod_create_tab4.png]]
 
 The third tab controls aspects of the filesystem with your mod, relating to the ARC Merging and Custom ARC Support functionalities.
 
@@ -34,7 +34,7 @@ The `Mergeable with other mods` checkbox marks your mod as a Merge Mod, this wil
 
 The `Generate default filesystem` checkbox will create the `win32` and `xenon` (`ps3 if your game directory points to an EBOOT) folders (as well as all the subdirectories within them) automatically upon creation of your mod.
 
-[[images/mod_create_tab4.png]]
+[[images/mod_create_tab5.png]]
 
 The `Server` field would be the network location to the `mod.ini` file created for the mod.
 
