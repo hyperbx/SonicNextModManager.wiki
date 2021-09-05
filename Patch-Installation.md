@@ -20,4 +20,4 @@ Right clicking on the patch list will show a menu with the following options:
 
 * The `Edit Patch` button will open the selected patch in your default text editor (if no text editor is associated with the .mlua format then Windows will ask which program you wish to open it with).
 
-* The `Delete Patch` button will simply remove the selected mod from your Patches folder and from your Patch List.
+* The `Delete Patch` button will simply remove the selected patch from your Patches folder and from your Patch List.

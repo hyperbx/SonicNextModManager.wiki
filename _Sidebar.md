@@ -11,4 +11,5 @@
  - For Mod Developers
     - [Creating a Mod](Creating-a-Mod)
  - For Patch Developers
+    - [Creating a Patch](Creating-a-Patch)
     - [Scripting Language](Scripting-Language)
