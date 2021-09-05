@@ -4,20 +4,23 @@ The Emulator Tab allows you to configure various Xenia options (RPCS3 lacks the 
 
 ***
 
-### Graphics API
-This option will allow you to change Xenia’s Graphics API between DirectX 12 and Vulkan, this should only be changed if your computer cannot run Xenia with DirectX 12, as the Vulkan Renderer is very inaccurate and causes multiple graphical anomalies in game.
+### Arguments
+This options allows the user to specify various command line parameters to affect the emulator. Most users will never need to use this option. For a full list of arguments, check the documentation for your emulator of choice.
 
-### Force Render Target Views
-This option changes Xenia to use the Render Target Views system; however, this option heavily slows the game down and should be left unchecked in most cases.
+### API
+This option will allow you to change Xenia’s Graphics API between DirectX 12, Vulkan or a Custom API, this should only be changed if your computer cannot run Xenia with DirectX 12, as the Vulkan Renderer is very inaccurate and causes multiple graphical anomalies in game.
 
-### 2x Resolution
-This options causes the game to render and output at a higher resolution (1440p rather than 720p), while this increases the game’s visual quality, it severely increases Xenia’s performance requirements, often slowing the game to half speed, and should be left unchecked in most cases.
+### Language
+Sets the emulated system's language; if the game supports the selected language (those being English, French, German, Italian, Japanese and Spanish) then the game will use the approriate text translations (Japanese and English both have full voice acting as well). If the game does not support the selected language then it appears to default to English.
+
+### Resolution
+Changes Xenia's internal Rendering Resolution, between 720p (which is the default resolution), 1440p (2x Native Resolution) and 2160p (3x Native Resolution, or 4K). While this increases the game’s visual quality, it severely increases Xenia’s performance requirements and will impact the game's playability depending on the hardware being used.
 
 ### V-Sync
 This options synchronises Xenia to your monitor’s refresh rate to help prevent screen tearing issues.
 
-### Enable Gamma
-Changes Xenia’s Gamma setting, resulting in more accurate colours in game.
+### Gamme Correction
+Enable's Xenia’s Gamma Correction, resulting in more accurate colours in game.
 
 ### Launch in Fullscreen
 This option will maximise Xenia to fill your monitor upon launch, unchecking this option will keep it in a 1280x720 window instead.

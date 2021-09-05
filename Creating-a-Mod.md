@@ -20,9 +20,13 @@ The `System` drop-down box determines which version of the game your mod is desi
 
 The second tab is where you should write a description of your mod. This will be seen by the user when they view your mod information, so ensure it is useful. This can also be a good spot to credit others who worked on your mod if they are not included in the author field.
 
+[[images/mod_create_tab3.png]]
+
+The third tab allows you to force on certain patches (in case your mod is designed around their changes or effects) or create a Hybrid Patch, which bundles a custom patch with your mod. For information on writing a Hybrid Patch, check out the documentation on the Mod Manager's [Patch Script Language](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Scripting-Language).
+
 [[images/mod_create_tab4.png]]
 
-The third tab controls aspects of the filesystem with your mod, relating to the ARC Merging and Custom ARC Support functionalities.
+The fourth tab controls aspects of the filesystem with your mod, relating to the ARC Merging and Custom ARC Support functionalities.
 
 The `Read-only` field is only available if your mod is marked as being `Mergeable with other mods`. Any arcs included in this box will be ignored by the merge engine and simply be copied instead, this is useful for stage mods, where you don't want your custom terrain to be merged with the base game's.
 
@@ -35,6 +39,8 @@ The `Mergeable with other mods` checkbox marks your mod as a Merge Mod, this wil
 The `Generate default filesystem` checkbox will create the `win32` and `xenon` (`ps3 if your game directory points to an EBOOT) folders (as well as all the subdirectories within them) automatically upon creation of your mod.
 
 [[images/mod_create_tab5.png]]
+
+The final tab allows you to set up an update server for your mod, allowing it to be automatically updated from a remote source.
 
 The `Server` field would be the network location to the `mod.ini` file created for the mod.
 

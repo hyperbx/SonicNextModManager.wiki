@@ -5,9 +5,9 @@ Certain game elements can be modified from the Tweaks Tab, allowing small adjust
 ### Renderer
 This option allows the user to select between four different in game render scripts.
 
-**Default** is the unmodified base game renderer that can render every effect, but has performance issues.
+**Default** is the unmodified base game renderer that can render every effect, but may have performance issues when MSAA is enabled (see below).
 
-**Optimised** is a customised renderer based on the Multiplayer Mode’s renderer, which preserves most (if not all) the effect from the Default Renderer while also running smoother in most scenarios.
+**Optimised** is a customised renderer based on the Multiplayer Mode’s renderer, which preserves most (if not all) the effect from the Default Renderer while also running smoother in most scenarios. This renderer has been deprecated thanks to the discovery that nearly all of its performance benefits can be gained on the Default Renderer by disabling MSAA, while still preserving every other graphical effect.
 
 **Destructive** is a stripped down version of the Default Renderer which disables a lot of the game’s graphical effects in favour of allowing the game to be playable using the Vulkan API in Xenia. Only enable this if you have to use Vulkan.
 
@@ -19,7 +19,7 @@ This option allows the user to select between four different resolutions for the
 Alternatively, you can choose to completely disable the realtime reflections.
 
 ### Anti-Aliasing
-This option allows the user to change the level of [Multisample Anti-Aliasing](https://en.wikipedia.org/wiki/Multisample_anti-aliasing) the game uses, either turning the Anti-Aliasing off or increasing it from its default 2x to 4x.
+This option allows the user to change the level of [Multisample Anti-Aliasing](https://en.wikipedia.org/wiki/Multisample_anti-aliasing) the game uses, either turning the Anti-Aliasing off or increasing it from its default 2x to 4x. Increasing the Anti-Aliasing to 4x requires more powerful hardware, whereas turning it off heavily boosts performance.
 
 This option will only work with the Default Renderer and not any of the alternative Render Options.
 
@@ -34,3 +34,5 @@ These options allow the user to configure the position of the in game camera, ch
 These options allow the user to tweak various parameters of the in game characters, helping to make certain characters more fun to control.
 
 **Amy’s Hammer Range** allows the user to configure the range at which Amy’s Piko Piko Hammer attack will make contact with an enemy or physics object, allowing her to attack things from a further distance than the short range in the standard game.
+
+**Begin with Rings** simply allows the user to set how many Rings they should have when a stage is started or restarted from a checkpoint.

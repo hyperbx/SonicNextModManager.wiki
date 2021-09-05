@@ -2,7 +2,7 @@
 
 Once you have configured the Mod Manager, it's time to download and prepare some mods for installation. The [Sonic ‘06 GameBanana page](https://gamebanana.com/games/6836) is the main hub for Sonic ‘06 mods, so most mods will be found there.
 
-Mods on GameBanana support a 1-Click Install system, allowing the user to download and automatically extract the mod to their mods directory. For information on enabling this, see the [Protocol Manager](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Protocol-Manager) page, for now though, we will cover manually downloading and extracting mods.
+Mods on GameBanana support a 1-Click Install system, allowing the user to download and automatically extract the mod to their mods directory. For information on enabling this, see the [Settins](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Settings) page, for now though, we will cover manually downloading and extracting mods.
 
 [[images/gamebanana_files.PNG]]
 
@@ -28,8 +28,8 @@ If you right click on a mod in your Mod List, then you will be presented with a 
 
 * The `Check for Updates` button will check the mod's update server to see if you have the most recent version. Not all mods support this feature however.
 
-* The `Create Mod` button will bring up the Mod Creator. For information on using this to create the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+* The `Create Mod` button will bring up the Mod Creator. For information on using this to create the structure for a mod, see the [Mod Creator page](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Creating-a-Mod).
 
-* The `Edit Mod` button will bring up the Mod Creator and fill in the details from the selected mod. For information on using this to edit the structure for a mod, see the [Mod Creator page](Creating-a-Mod).
+* The `Edit Mod` button will bring up the Mod Creator and fill in the details from the selected mod. For information on using this to edit the structure for a mod, see the [Mod Creator page](https://github.com/Knuxfan24/Sonic-06-Mod-Manager/wiki/Creating-a-Mod).
 
 * The `Delete Mod` button will simply remove the selected mod from your Mods folder and from your Mods List.
