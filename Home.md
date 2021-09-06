@@ -20,5 +20,5 @@
  - For Mod Developers
     - [Creating a Mod](Creating-a-Mod) - information on how to create a mod from within the Sonic '06 Mod Manager.
  - For Patch Developers
-    - [Creating a Patch](Creating-a-Patch) - information on how to create the base file for your own patch from within the Sonic '06 Mod Manager.
+    - [Creating a Patch](Creating-a-Patch) - information on how to create the base file for a patch from within the Sonic '06 Mod Manager.
     - [Scripting Language](Scripting-Language) - a list of functions you can use to make your own patches with.
