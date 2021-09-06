@@ -1,8 +1,13 @@
 [[images/emulator.png]]
 
-The Emulator Tab allows you to configure various Xenia options (RPCS3 lacks the useful command line parameters to enable this configuration) and change your emulator executable and external save file. As the first two options were already covered on the [First Time Setup page](First-Time-Setup), we will skip them and detail the various Xenia options available.
+The Emulator Tab allows you to configure various Xenia options (RPCS3 lacks the useful command line parameters to enable this configuration) and change your emulator executable and external save file.
 
 ***
+### Emulator Executable
+Allows you to change the path to your Xbox 360 or PlayStation 3 emulator.
+
+### Save Data
+This option allows you to choose a save file to use whenever the game is launched through the Mod Manager, for most users, leaving this box empty will be fine, as the game will just use its normal save file within your chosen emulator.
 
 ### Arguments
 This options allows the user to specify various command line parameters to affect the emulator. Most users will never need to use this option. For a full list of arguments, check the documentation for your emulator of choice.
